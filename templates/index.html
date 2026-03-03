@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="./static/css/style.css">
+</head>
+<body>
+
+    {% if name == None %}
+        <h1>ЗАРЕГЕСТРИРУЙСЯ</h1>
+    {% else %}
+        <h1>Привет, меня зовут  {{ name }}</h1>
+        <p>Мне 13 лет и я создаю сайты на Flask. Я {{ name }} и мне 13, кстати <br/>
+        Сейчас ты смотришь на мой сайт Я {{ name }} и мне 13, кстати.</p>
+    {% endif %}
+    <p>{{ products }}</p>
+    {% if age >= 18 %}
+        <h1>доступ разрещён</h1>
+    {% else %}
+        <h1>Доступ запрещён </h1>
+    {% endif %}
+
+    <ol>
+        {% for product in products %}
+            <li>{{ product }}</li>
+        {% endfor %}
+    </ol>
+
+
+    <ol>
+        {% for game in games %}
+        <li>{{game}}</li>
+        {% endfor %}
+    </ol>
+</body>
+</html>
